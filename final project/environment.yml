@@ -1,0 +1,15 @@
+name: thirstwave-data
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - xarray
+  - dask
+  - netcdf4
+  - numpy
+  - matplotlib
+  - pandas
+  - pyarrow
+  - requests
+  - scipy
+  - ipykernel

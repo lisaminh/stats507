@@ -1,0 +1,12 @@
+{
+  "ROOT": "/glade/derecho/scratch/$USER/thirstwave_gpp_pilot",
+  "GRIDMET_SOURCE": "/glade/campaign/collections/gdex/data/d761426",
+  "start_year": 2001,
+  "end_year": 2003,
+  "clim_start_year": 2001,
+  "clim_end_year": 2025,
+  "year_settings": {
+    "start_year, end_year": "First and last calendar years for thirstwave detection, inclusive.",
+    "clim_start_year, clim_end_year": "First and last calendar years used for the PET P90 and mean GPP climatologies, inclusive. Use all dates in these years for the 15-day windows. Select April-September from the resulting climatologies."
+  }
+}
